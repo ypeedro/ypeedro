@@ -70,6 +70,8 @@ Combino conhecimento técnico, criatividade, pensamento analítico e visão de n
 Projeto autoral de engenharia de software aplicada ao desenvolvimento de experiências interativas na plataforma Roblox.
 
 O projeto reúne sistemas interdependentes, envolvendo arquitetura cliente-servidor, persistência de dados, interfaces, economia virtual e gerenciamento de estados.
+[🔗 Acessar documentação do projeto](https://github.com/ypeedro/ferro-velho-do-milhao)
+
 
 #### Arquitetura e recursos técnicos
 
